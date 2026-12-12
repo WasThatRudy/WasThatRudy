@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-11T16:29:28Z",
+  "fetched_at": "2026-12-12T15:39:20Z",
   "followers": 6,
   "public_repos": 55,
   "merged_prs": 135,
-  "open_prs": 6,
+  "open_prs": 5,
   "merged_prs_external": 103,
   "external_repo_count": 16,
   "stars_earned": 16,
@@ -45,7 +45,7 @@
       "label": "Headlamp",
       "org": "CNCF",
       "merged": 17,
-      "open": 2
+      "open": 1
     },
     {
       "repo": "Apicurio/apicurio-registry",
