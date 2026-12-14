@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-13T14:30:44Z",
+  "fetched_at": "2026-12-14T15:46:12Z",
   "followers": 6,
   "public_repos": 55,
-  "merged_prs": 135,
-  "open_prs": 5,
-  "merged_prs_external": 103,
-  "external_repo_count": 16,
+  "merged_prs": 140,
+  "open_prs": 4,
+  "merged_prs_external": 108,
+  "external_repo_count": 17,
   "stars_earned": 16,
   "repos": [
     {
@@ -62,25 +62,25 @@
       "open": 0
     },
     {
+      "repo": "flatcar/nebraska",
+      "label": "Nebraska",
+      "org": "Flatcar",
+      "merged": 1,
+      "open": 0
+    },
+    {
       "repo": "podman-container-tools/podman",
       "label": "Podman",
       "org": "Containers",
       "merged": 1,
       "open": 0
-    },
-    {
-      "repo": "flatcar/nebraska",
-      "label": "Nebraska",
-      "org": "Flatcar",
-      "merged": 0,
-      "open": 1
     }
   ],
   "merged_by_repo": {
     "ShinichiShi/SinkedIn": 30,
+    "pointblank-club/PB_Website": 19,
     "kubernetes-sigs/headlamp": 17,
     "pointblank-club/Zenith": 16,
-    "pointblank-club/PB_Website": 15,
     "WasThatRudy/resume": 15,
     "WasThatRudy/loan-wolf-user": 13,
     "pointblank-club/iict-hack": 7,
@@ -93,6 +93,7 @@
     "WasThatRudy/segfault-2026": 1,
     "Apicurio/apicurio-registry": 1,
     "podman-container-tools/podman": 1,
+    "flatcar/nebraska": 1,
     "govindup63/Glim": 1,
     "sxivansx/GitWall": 1,
     "jaegertracing/jaeger-ui": 1,
