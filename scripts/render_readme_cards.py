@@ -501,7 +501,6 @@ def card_upstream(s: dict) -> None:
                spacing=1.4, cls="fade", style=delay(.18))
     c.rule(PAD, head_y + 12, W - 2 * PAD, cls="fade", style=delay(.2))
 
-    peak = max((u["merged"] for u in rows), default=1) or 1
     for i, u in enumerate(rows):
         y = top + 16 + i * 25
         d = .26 + i * .07
@@ -509,11 +508,6 @@ def card_upstream(s: dict) -> None:
         c.text(236, y, c.fit("mono", u["repo"], 12, 300), font="mono", size=12, fill=MUTED,
                cls="rise", style=delay(d + .03))
 
-        bar_x, bar_w = 568, 136
-        c.rect(bar_x, y - 9, bar_w, 6, TRACK, rx=3)
-        if u["merged"]:
-            c.rect(bar_x, y - 9, max(6, round(bar_w * u["merged"] / peak)), 6, ACCENT_DIM, rx=3,
-                   cls="growx" if not STATIC else "", style=delay(d + .08) if not STATIC else "")
         c.text(742, y, str(u["merged"]), font="monomd", size=14,
                fill=TEXT if u["merged"] else MUTED, anchor="end", cls="rise", style=delay(d + .1))
         c.text(W - PAD, y, str(u["open"]) if u["open"] else "—", font="mono", size=14,
