@@ -33,4 +33,4 @@ Software engineer based in Bangalore, India. I build web frontends with React, N
 
 [rudraksha.tech](https://www.rudraksha.tech) · [LinkedIn](https://linkedin.com/in/rudrakshasingh18) · rudraksharss@gmail.com
 
-<sub>The graph and statistics are rendered from live GitHub data and refreshed daily.</sub>
+<sub>The statistics are rendered from live GitHub data and refreshed daily.</sub>
