@@ -18,6 +18,10 @@ Software engineer based in Bangalore, India. I build web frontends with React, N
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 
+### Hacktoberfest
+
+[![Hacktoberfest Holopin badges](https://holopin.me/rudrakshass)](https://holopin.io/@rudrakshass)
+
 ### Contact
 
 [rudraksha.tech](https://www.rudraksha.tech) · [LinkedIn](https://linkedin.com/in/rudrakshasingh18) · rudraksharss@gmail.com
