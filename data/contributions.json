@@ -1,43 +1,8 @@
 {
   "user": "WasThatRudy",
-  "fetched_at": "2026-12-26T07:21:07Z",
-  "total": 2523,
+  "fetched_at": "2026-12-27T07:20:37Z",
+  "total": 2501,
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-22",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 14,
-      "level": 1
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 3,
-      "level": 1
-    },
     {
       "date": "2025-12-28",
       "count": 18,
@@ -1855,6 +1820,11 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0
     }
