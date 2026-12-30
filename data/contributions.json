@@ -1,6 +1,6 @@
 {
   "user": "WasThatRudy",
-  "fetched_at": "2026-12-29T08:24:23Z",
+  "fetched_at": "2026-12-30T07:58:53Z",
   "total": 2505,
   "days": [
     {
@@ -1835,6 +1835,11 @@
     },
     {
       "date": "2026-12-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-30",
       "count": 0,
       "level": 0
     }
